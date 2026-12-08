@@ -52,8 +52,8 @@ Below are screenshots of the main flows:
 1. **Clone the repo:**
 
  ```bash
- git clone <repo-url>
- cd nextjs-passwordless-auth
+ git clone https://github.com/scalekit-developers/passwordless-auth-demos.git
+ cd passwordless-auth-demos/nextjs-passwordless-auth
  ```
 
 2. **Install dependencies:**
