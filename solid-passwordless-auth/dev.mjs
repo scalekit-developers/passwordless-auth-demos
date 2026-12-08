@@ -1,1 +1,0 @@
-import '@solidjs/start/server';
